@@ -1,0 +1,6 @@
+apiVersion: v2
+name: platform-app
+description: A Helm chart for deploying applications via the Multi-Cloud K8s Deployment Platform
+type: application
+version: 0.1.0
+appVersion: "1.0.0"
